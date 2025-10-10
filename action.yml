@@ -8,9 +8,6 @@ inputs:
   title:
     description: 'Title for the created GitHub Check'
     required: true
-  token:
-    description: 'The GitHub authentication token'
-    default: ${{ github.token }}
   show-passed-tests:
     description: 'Show passed tests'
     default: false
